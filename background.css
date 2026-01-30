@@ -1,0 +1,16 @@
+.backgroundimg {
+    background-image: url(lebron.jpeg);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+}
+.bgcolor {
+    background-color: yellow;
+}
+.gradient1 {
+    background: linear-gradient(to right, red, yellow, green, blue);
+    height: 300px;
+}
+.gradient2 {
+    background: radial-gradient(circle, blue, red, purple);
+    height: 14px;
+}
